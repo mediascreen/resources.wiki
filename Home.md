@@ -1,6 +1,17 @@
 ## Javascript
+### Collections
+https://github.com/bolshchikov/js-must-watch
+https://github.com/AllThingsSmitty/must-watch-javascript
+https://www.reddit.com/r/javascript/comments/3ycqeo/best_jsdev_talks_online/
+https://egghead.io/ (paid)
 
+### Videos
+https://www.youtube.com/watch?v=C_yj4k4QZVI
 
 ## PHP
-
+### Collections
+https://github.com/phptodayorg/php-must-watch
+https://www.reddit.com/r/PHP/comments/3kklt5/18_mustwatch_php_architecture_talks_13hrs/
+https://streamacon.com/video/laracon-us
+https://laracasts.com/ (paid)
 
