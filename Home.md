@@ -1,9 +1,9 @@
 ## Javascript
 ### Collections
-[JS must watch](https://github.com/bolshchikov/js-must-watch)
-[JS must watch 2](https://github.com/AllThingsSmitty/must-watch-javascript)
-https://www.reddit.com/r/javascript/comments/3ycqeo/best_jsdev_talks_online/
-https://egghead.io/ (paid)
+* [JS must watch](https://github.com/bolshchikov/js-must-watch)
+* [JS must watch 2](https://github.com/AllThingsSmitty/must-watch-javascript)
+* [Reddit collection of JS videos](https://www.reddit.com/r/javascript/comments/3ycqeo/best_jsdev_talks_online/)
+* [Egghead](https://egghead.io/) (paid)
 
 ### Videos
 [Kyle Simpson - The Economy of Keystrokes](https://www.youtube.com/watch?v=C_yj4k4QZVI)
