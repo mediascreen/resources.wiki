@@ -9,6 +9,7 @@
 [Kyle Simpson - The Economy of Keystrokes](https://www.youtube.com/watch?v=C_yj4k4QZVI)
 
 ### Re
+https://discuss.reactjs.org/
 
 ## PHP
 ### Curated video collections
