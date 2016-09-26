@@ -8,8 +8,12 @@
 ### Individual videos
 [Kyle Simpson - The Economy of Keystrokes](https://www.youtube.com/watch?v=C_yj4k4QZVI)
 
-### Re
-https://discuss.reactjs.org/
+### General JS
+[Callback Hell](http://callbackhell.com/)
+[Functional programming in JS](https://medium.com/@cscalfani/so-you-want-to-be-a-functional-programmer-part-1-1f15e387e536)
+
+### React
+[React forum](https://discuss.reactjs.org/)
 
 ## PHP
 ### Curated video collections
